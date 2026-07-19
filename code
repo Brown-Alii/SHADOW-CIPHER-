@@ -28,7 +28,7 @@ def display_banner():
     print("   ╚════██║██╔══██║██╔══██║██║  ██║██║   ██║██║███╗██║")
     print("   ███████║██║  ██║██║  ██║██████╔╝╚██████╔╝╚███╔███╔╝")
     print("   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝  ╚═════╝  ╚══╝╚══╝")
-    print("              C I P H E R  —  v1.0")
+    print("              C I P H E R  —  v2.0")
     print("=" * 54)
     print("  [SECURE CHANNEL ACTIVE] Agent messaging system")
     print("=" * 54)
